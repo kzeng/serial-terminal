@@ -37,6 +37,9 @@ jobs:
       - name: Generate macOS platform files
         run: flutter create --platforms=macos .
 
+      - name: Allow sandboxed app to access serial ports
+        run: python3 tool/configure_macos_serial_entitlements.py
+
       - name: Get dependencies
         run: flutter pub get
 

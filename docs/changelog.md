@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- 修复 macOS 沙盒应用缺少串口设备 entitlement，导致打开 `/dev/cu.*` 返回 `Operation not permitted`。
 - 添加 MIT License 和公开代码签名策略。
 - 准备 SignPath Foundation GitHub Actions 签名流程；获得项目批准并配置变量后，主分支构建会自动提交 Windows 产物签名。
 
